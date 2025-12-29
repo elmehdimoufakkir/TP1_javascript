@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Somme des temps</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Somme de trois mesures de temps</h1>
+
+    <div class="bloc">
+        <h3>Premier temps</h3>
+        <input type="number" id="h1" placeholder="Heures">
+        <input type="number" id="m1" placeholder="Minutes">
+        <input type="number" id="s1" placeholder="Secondes">
+    </div>
+
+    <div class="bloc">
+        <h3>Deuxième temps</h3>
+        <input type="number" id="h2" placeholder="Heures">
+        <input type="number" id="m2" placeholder="Minutes">
+        <input type="number" id="s2" placeholder="Secondes">
+    </div>
+
+    <div class="bloc">
+        <h3>Troisième temps</h3>
+        <input type="number" id="h3" placeholder="Heures">
+        <input type="number" id="m3" placeholder="Minutes">
+        <input type="number" id="s3" placeholder="Secondes">
+    </div>
+
+    <div class="buttons">
+        <button onclick="calculer()">Somme</button>
+        <button onclick="effacer()">Effacer</button>
+    </div>
+
+    <div class="resultat">
+        <input type="text" id="j" placeholder="Jours" readonly>
+        <input type="text" id="h" placeholder="Heures" readonly>
+        <input type="text" id="m" placeholder="Minutes" readonly>
+        <input type="text" id="s" placeholder="Secondes" readonly>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>QCM JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>QCM JavaScript</h1>
+
+    <form id="qcmForm">
+
+        
+        <div class="question">
+            <p>1. JavaScript est :</p>
+            <label><input type="radio" name="q1" value="a"> Un langage compilé</label>
+            <label><input type="radio" name="q1" value="b"> Un langage interprété</label>
+            <label><input type="radio" name="q1" value="c"> Un système d'exploitation</label>
+        </div>
+
+        
+        <div class="question">
+            <p>2. Les langages du Web sont :</p>
+            <label><input type="checkbox" name="q2" value="html"> HTML</label>
+            <label><input type="checkbox" name="q2" value="css"> CSS</label>
+            <label><input type="checkbox" name="q2" value="js"> JavaScript</label>
+            <label><input type="checkbox" name="q2" value="php"> PHP</label>
+        </div>
+
+        
+        <div class="question">
+            <p>3. Quel langage permet d’ajouter l’interactivité ?</p>
+            <label><input type="radio" name="q3" value="html"> HTML</label>
+            <label><input type="radio" name="q3" value="css"> CSS</label>
+            <label><input type="radio" name="q3" value="js"> JavaScript</label>
+        </div>
+
+        
+        <div class="question">
+            <p>4. Les types de données en JavaScript :</p>
+            <label><input type="checkbox" name="q4" value="number"> Number</label>
+            <label><input type="checkbox" name="q4" value="string"> String</label>
+            <label><input type="checkbox" name="q4" value="boolean"> Boolean</label>
+            <label><input type="checkbox" name="q4" value="table"> Table</label>
+        </div>
+
+        
+        <div class="question">
+            <p>5. Les objets du navigateur sont :</p>
+            <label><input type="checkbox" name="q5" value="window"> Window</label>
+            <label><input type="checkbox" name="q5" value="document"> Document</label>
+            <label><input type="checkbox" name="q5" value="console"> Console</label>
+            <label><input type="checkbox" name="q5" value="cpu"> CPU</label>
+        </div>
+
+        <div class="buttons">
+            <button type="button" onclick="initQCM()">Initialiser</button>
+            <button type="button" onclick="showCorrection()">Corrigé</button>
+            <button type="button" onclick="showResult()">Résultat</button>
+        </div>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
